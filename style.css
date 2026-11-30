@@ -40,3 +40,8 @@ body {
     grid-row: span 2;
 }
 
+.box4 {
+    background: white;
+    color: black;
+}
+
