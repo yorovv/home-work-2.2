@@ -34,3 +34,9 @@ body {
     background: #34445c;
 }
 
+.box3 {
+    background: white;
+    color: black;
+    grid-row: span 2;
+}
+
