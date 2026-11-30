@@ -1,0 +1,32 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #eeeeee;
+    padding: 50px;
+    font-family: Arial;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: 220px 220px;
+    gap: 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.box {
+    padding: 25px;
+    border-radius: 12px;
+    color: white;
+}
+
+.box1 {
+    background: #6545a5;
+    grid-column: span 2;
+}
+
